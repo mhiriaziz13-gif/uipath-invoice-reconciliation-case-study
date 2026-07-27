@@ -1,0 +1,51 @@
+{
+  "synthetic_notice": "Synthetic demonstration data. Not derived from Sunshine Holiday Group production records.",
+  "rules_reference": "DEMO-RULESET-001",
+  "hotel": "Demo Hotel Alpha",
+  "market": "Demo Market North",
+  "currency": "EUR",
+  "validity_periods": [
+    {
+      "period_id": "DEMO-PERIOD-001",
+      "from": "2030-05-01",
+      "to": "2030-05-31"
+    }
+  ],
+  "room_types": [
+    {
+      "code": "DEMO-ROOM-A",
+      "name": "Demo Room Type A",
+      "maximum_demo_occupancy": 3
+    }
+  ],
+  "meal_plans": [
+    {
+      "code": "DEMO-MEAL-PLAN",
+      "name": "Demo Meal Plan"
+    }
+  ],
+  "supplements": [
+    {
+      "code": "DEMO-SUPPLEMENT-REVIEW",
+      "condition": "Fictional condition requiring manual interpretation",
+      "value": "DEMO-VALUE-NOT-COMMERCIAL"
+    }
+  ],
+  "discounts": [
+    {
+      "code": "DEMO-DISCOUNT-001",
+      "condition": "Fictional non-cumulative demonstration condition",
+      "value": "DEMO-VALUE-NOT-COMMERCIAL"
+    }
+  ],
+  "restrictions": [
+    {
+      "code": "DEMO-RESTRICTION-001",
+      "description": "Fictional minimum-stay demonstration only"
+    }
+  ],
+  "manual_review_conditions": [
+    "Ambiguous Demo Room Type A classification",
+    "Uncertain DEMO-SUPPLEMENT-REVIEW applicability"
+  ]
+}
