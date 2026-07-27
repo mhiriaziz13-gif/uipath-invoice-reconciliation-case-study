@@ -8,7 +8,10 @@ flowchart TD
     C -- No --> X3[Review exception]
     D -- Yes --> E[Accepted for final review]
     D -- No --> X4[Manual-review exception]
-    X1 --> F[Human review]
-    X2 --> F
-    X3 --> F
-    X4 --> F
+    X1 --> H[Human review]
+    X2 --> H
+    X3 --> H
+    X4 --> H
+    H --> R{Issue resolved?}
+    R -- Yes --> E
+    R -- No --> Z[Blocked or returned for clarification]
