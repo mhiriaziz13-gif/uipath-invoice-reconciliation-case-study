@@ -1,0 +1,13 @@
+flowchart LR
+    subgraph Before
+        B1[Fragmented source review] --> B2[Repeated manual matching]
+        B2 --> B3[Repeated commercial-rule checks]
+        B3 --> B4[Manual report consolidation]
+    end
+
+    subgraph After
+        A1[Structured ingestion] --> A2[Centralised matching]
+        A2 --> A3[Structured rule validation]
+        A3 --> A4[Exception report]
+        A4 --> A5[Human approval]
+    end

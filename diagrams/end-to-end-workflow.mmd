@@ -1,0 +1,11 @@
+flowchart LR
+    A[Input Sources] --> B[Preparation]
+    B --> C[Booking and Voucher Matching]
+    C --> D[Stay and Room Validation]
+    D --> E[Commercial-Rule Validation]
+    E --> F[Exception Classification]
+    F --> G[Structured Reporting]
+    G --> H[Human Review]
+    H --> I[Final Output]
+    E -. Uncertain validation .-> J[Manual Review]
+    J --> F
