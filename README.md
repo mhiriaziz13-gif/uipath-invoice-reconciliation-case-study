@@ -153,6 +153,6 @@ The work reinforced that sound automation starts with process understanding and 
 
 ## Contact
 
-Ahmed Aziz Mhiri  
-[LinkedIn](https://www.linkedin.com/in/ahmed-aziz-mhiri/)  
-[Email](mailto:mhiriaziz13@gmail.com)
+Ahmed Aziz Mhiri
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-aziz-mhiri/) · [Email](mailto:mhiriaziz13@gmail.com)
