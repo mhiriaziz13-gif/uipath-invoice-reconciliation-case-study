@@ -10,7 +10,10 @@ Validation combines structured checks with accountable review. It does not assum
 4. **Rule checks** evaluate applicable generic commercial conditions.
 5. **Consistency checks** compare dates, room, occupancy, meal-plan and related information.
 6. **Exception review** routes missing, conflicting or uncertain results to a person.
-7. **Final human approval** confirms outputs before report delivery.
+7. **Resolution decision** either clears the issue for final review or blocks and returns it for clarification.
+8. **Final human approval** confirms outputs before report delivery.
+
+No uncertain result reaches final acceptance without accountable human review. If the reviewer cannot resolve an exception from the available evidence, the item remains blocked or is returned for clarification.
 
 ## Synthetic regression scenarios
 
@@ -18,6 +21,8 @@ Small fictional scenarios can exercise expected passes, missing records, mismatc
 
 ## Repository validation
 
-The repository includes a preventive guard that checks file types, example notices, links and common secret patterns. Passing that automated check does not guarantee that all confidential information is absent; manual review remains required before publication.
+The repository includes a preventive guard based on a strict tracked-file allowlist. It checks approved file locations, synthetic notices and identifiers, HTML safety constraints, relative links, Mermaid sources, file size and common secret patterns. Unknown and binary file types are rejected by default.
+
+Passing the automated checks does not guarantee that all confidential information is absent; manual review remains required before publication.
 
 The validation decision source is available in [validation-decision-flow.mmd](../diagrams/validation-decision-flow.mmd).
