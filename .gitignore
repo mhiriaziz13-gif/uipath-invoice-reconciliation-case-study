@@ -1,0 +1,48 @@
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*credential*
+*password*
+*secret*
+
+# UiPath and operational exports
+*.xaml
+*.nupkg
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+*.zip
+*.rar
+*.7z
+*production-export*
+*real-data*
+*customer-data*
+exports/
+output/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE metadata
+.idea/
+.vscode/
+*.user
+*.suo
