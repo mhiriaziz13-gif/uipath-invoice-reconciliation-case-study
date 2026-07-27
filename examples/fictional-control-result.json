@@ -1,0 +1,35 @@
+{
+  "synthetic_notice": "Synthetic demonstration data. Not derived from Sunshine Holiday Group production records.",
+  "control_reference": "DEMO-CONTROL-001",
+  "booking_reference": "DEMO-BOOKING-001",
+  "invoice_reference": "DEMO-INVOICE-001",
+  "validation_status": "review_required",
+  "checks": [
+    {
+      "check_id": "DEMO-CHECK-001",
+      "name": "Booking match",
+      "status": "passed"
+    },
+    {
+      "check_id": "DEMO-CHECK-002",
+      "name": "Stay dates",
+      "status": "passed"
+    },
+    {
+      "check_id": "DEMO-CHECK-003",
+      "name": "Supplement classification",
+      "status": "review_required"
+    }
+  ],
+  "exceptions": [
+    {
+      "exception_id": "DEMO-EXCEPTION-001",
+      "category": "supplement_uncertainty",
+      "severity": "review_required",
+      "description": "The fictional supplement condition requires human interpretation."
+    }
+  ],
+  "human_review_required": true,
+  "reviewed_by": "Demo Reviewer",
+  "review_status": "pending"
+}

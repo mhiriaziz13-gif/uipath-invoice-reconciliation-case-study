@@ -1,0 +1,14 @@
+flowchart TD
+    A{Required data available?}
+    A -- Yes --> B{Matching record found?}
+    A -- No --> X1[Blocking exception]
+    B -- Yes --> C{Commercial rule identified?}
+    B -- No --> X2[Review exception]
+    C -- Yes --> D{Validation result certain?}
+    C -- No --> X3[Review exception]
+    D -- Yes --> E[Accepted for final review]
+    D -- No --> X4[Manual-review exception]
+    X1 --> F[Human review]
+    X2 --> F
+    X3 --> F
+    X4 --> F

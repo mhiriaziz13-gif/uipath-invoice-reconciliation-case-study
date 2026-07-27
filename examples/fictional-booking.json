@@ -1,0 +1,14 @@
+{
+  "synthetic_notice": "Synthetic demonstration data. Not derived from Sunshine Holiday Group production records.",
+  "booking_reference": "DEMO-BOOKING-001",
+  "agency": "Demo Agency North",
+  "hotel": "Demo Hotel Alpha",
+  "check_in": "2030-05-10",
+  "check_out": "2030-05-14",
+  "adults": 2,
+  "children": 1,
+  "room_type": "Demo Room Type A",
+  "meal_plan": "Demo Meal Plan",
+  "voucher_reference": "DEMO-VOUCHER-001",
+  "currency": "EUR"
+}

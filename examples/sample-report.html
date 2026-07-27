@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synthetic control report</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, sans-serif; line-height: 1.5; }
+    body { margin: 0; color: #17212b; background: #f4f6f8; }
+    main { max-width: 960px; margin: 0 auto; padding: 1.25rem; }
+    header, section { background: #fff; border: 1px solid #c8d0d8; border-radius: .4rem; margin-bottom: 1rem; padding: 1rem; }
+    .banner { background: #fff4ce; border: 3px solid #765c00; color: #3d3000; font-weight: 700; padding: 1rem; }
+    .status { border-left: .35rem solid #8a5700; padding-left: .75rem; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #88949f; padding: .6rem; text-align: left; vertical-align: top; }
+    th { background: #e7edf3; }
+    caption { font-weight: 700; padding-bottom: .5rem; text-align: left; }
+    @media (max-width: 640px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { position: absolute; left: -10000px; }
+      td::before { content: attr(data-label) ": "; font-weight: 700; }
+      td { border-top: 0; }
+      tr { border-top: 1px solid #88949f; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { max-width: none; padding: 0; }
+      header, section { break-inside: avoid; border-color: #555; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="banner" role="note">Synthetic demonstration data — not derived from Sunshine Holiday Group production records.</p>
+
+    <header>
+      <h1>Synthetic booking-control report</h1>
+      <p>Demonstration reference: <strong>DEMO-CONTROL-001</strong></p>
+      <p>This invented report explains a human-in-the-loop control outcome. It does not imitate a production report.</p>
+    </header>
+
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <dl>
+        <dt>Booking</dt><dd>DEMO-BOOKING-001</dd>
+        <dt>Invoice</dt><dd>DEMO-INVOICE-001</dd>
+        <dt>Hotel</dt><dd>Demo Hotel Alpha</dd>
+        <dt>Agency</dt><dd>Demo Agency North</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="checks-heading">
+      <h2 id="checks-heading">Checks</h2>
+      <table>
+        <caption>Validation checks for the fictional record</caption>
+        <thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Explanation</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Check">Booking match</td><td data-label="Result">Passed</td><td data-label="Explanation">The fictional identifiers align.</td></tr>
+          <tr><td data-label="Check">Stay dates</td><td data-label="Result">Passed</td><td data-label="Explanation">The fictional dates are consistent.</td></tr>
+          <tr><td data-label="Check">Supplement classification</td><td data-label="Result">Review required</td><td data-label="Explanation">The invented condition is intentionally ambiguous.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="exceptions-heading">
+      <h2 id="exceptions-heading">Exceptions</h2>
+      <table>
+        <caption>Items requiring accountable review</caption>
+        <thead><tr><th scope="col">Reference</th><th scope="col">Category</th><th scope="col">Severity</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Reference">DEMO-EXCEPTION-001</td><td data-label="Category">Supplement uncertainty</td><td data-label="Severity">Review required</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="status" aria-labelledby="review-heading">
+      <h2 id="review-heading">Human-review status</h2>
+      <p><strong>Pending.</strong> Demo Reviewer must resolve the exception before this fictional result could be accepted.</p>
+    </section>
+  </main>
+</body>
+</html>

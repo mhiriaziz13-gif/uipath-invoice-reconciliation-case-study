@@ -1,0 +1,44 @@
+name: Documentation improvement
+description: Propose a safe correction or accessibility improvement to the public case study.
+title: "docs: "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not submit production data, contracts, invoices, reservations, customer information, credentials, internal screenshots or other confidential material. Describe the issue using abstract or independently invented examples only.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Improvement category
+      options:
+        - Documentation correction
+        - Accessibility improvement
+        - Synthetic-example improvement
+        - Diagram correction
+        - Validation-script improvement
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Public file or section
+      description: Identify the repository file or heading without including confidential paths.
+      placeholder: "docs/validation-strategy.md — Validation layers"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Explain the issue and suggested public wording.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Confidentiality confirmation
+      options:
+        - label: I have not included production, personal, commercial or credential material.
+          required: true
